@@ -8,11 +8,17 @@
 
 ---
 
+
 ## About
 
-I'm 18 and I build complete systems, from the database to the interface. I enjoy the parts of software that don't show on the screen: data modeling, business rules in the right layer, and integrating frontend and backend cleanly.
+I'm a Junior Software Developer at **Aero Concepts**, building internal systems and business applications with C#/.NET, WPF, MVVM, and MySQL.
 
-I completed a **technical course in Information Technology** (Técnico em Informática), where my capstone project was a full pricing and project management system, and I keep growing through real projects. My main interests are **software architecture**, **data integrity**, and **AI applied with engineering discipline**.
+My experience goes beyond implementation: I work with data modeling, business rules, system architecture, and translating operational needs into reliable software solutions.
+
+I also build Full Stack applications using TypeScript, React, Next.js, and Node.js. I'm particularly interested in **software architecture, data integrity, backend engineering, and AI applied with engineering discipline**.
+
+I completed a **technical degree in Information Technology** and continue developing my skills through professional experience and independent projects.
+
 
 ---
 
@@ -49,14 +55,18 @@ I completed a **technical course in Information Technology** (Técnico em Inform
 
 ## Featured Projects
 
-### [SquadBuilder](https://github.com/miguelquintanilhapy/squad-builder)
-AI copilot that helps founders and CTOs size software engineering squads, with cost, timeline, and risk estimates.
 
-- **The AI never does the math:** cost, timeline, and risk come from a deterministic TypeScript engine; the LLM only interprets the input and narrates the result
-- Validates the structured JSON returned by the model with **Zod** and exposes three internal API routes (analyze, recompute, negotiate)
-- Natural-language negotiation with a trail of comparable scenario versions, covered by **Vitest** tests
+### [Teto](https://github.com/miguelquintanilhapy/teto)
+A revenue tracking platform for Brazilian individual microentrepreneurs (MEIs), helping them monitor annual revenue, project growth, and avoid exceeding the legal revenue limit.
 
-`TypeScript` `Next.js` `React` `Tailwind` `Gemini`
+- **AI-powered document extraction:** uses AI models to extract financial data from invoices and Pix receipts, with user review before confirmation.
+- **Deterministic financial engine:** revenue tracking, projections, and threshold alerts are handled by tested application logic, not by the LLM.
+- **Resilient AI architecture:** model fallback routing through Gemini and OpenRouter.
+- **Engineering quality:** 475 automated tests, with GitHub Actions CI covering linting, type checking, security checks, and extraction quality gates.
+- Selected for the **in-person finals of Hack Brasil 2026**, in the Payments & Finance track.
+
+`Next.js` `TypeScript` `React` `Supabase` `PostgreSQL` `Gemini` `OpenRouter` `Vitest`
+
 
 ### [SAD Precificação](https://github.com/miguelquintanilhapy/sad-precificacao)
 Desktop system for quotes and project management, with a financial dashboard and PDF commercial proposals. Capstone project of my technical course in IT.
